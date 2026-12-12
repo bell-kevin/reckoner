@@ -34,7 +34,10 @@ self.addEventListener("fetch", (event) => {
           return res;
         })
         .catch(() =>
-          caches.match(req).then((hit) => hit || caches.match("/index.html")),
+          caches
+            .match(req)
+            .then((hit) => hit || caches.match(self.registration.scope))
+            .then((hit) => hit || caches.match(new URL("index.html", self.registration.scope).href)),
         ),
     );
     return;
