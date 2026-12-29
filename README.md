@@ -2,7 +2,7 @@
 
 # reckoner
 
-https://mathnotepad.net
+https://bell-kevin.github.io/reckoner/
 
 **A plain-text notepad where math answers itself.**
 
